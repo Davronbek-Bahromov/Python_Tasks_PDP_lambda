@@ -43,3 +43,5 @@ def low_stock(products, limit=10):
 
 def sort_by_category_then_price(products):
     return sorted(products, key=lambda p: (p["category"], p["price"]))
+
+# End of analytics module
