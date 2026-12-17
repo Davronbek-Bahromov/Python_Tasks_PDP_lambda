@@ -39,3 +39,5 @@ python main.py
 9. Low stock: ['Cheese', 'Honey', 'Juice']
 10. Category, then price: ['Bread', 'Milk', 'Cheese', 'Juice', 'Tea', 'Apple', 'Banana', 'Sugar', 'Rice', 'Honey']
 ```
+
+Python 3 kerak.
