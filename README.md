@@ -2,7 +2,7 @@
 
 TezBozor onlayn oziq-ovqat do'koni uchun mahsulotlar tahlili moduli. Dastur har kuni ertalab hisobot chiqaradi: eng arzon mahsulot, tugab qolganlari va ombordagi tovarlarning umumiy qiymati.
 
-**Muallif:** ISMINGIZ FAMILIYANGIZ, 101-guruh
+**Muallif:** Davronbek Baxromov Mansur o'g'li, 101-guruh
 
 ## Qanday ishga tushiriladi
 
